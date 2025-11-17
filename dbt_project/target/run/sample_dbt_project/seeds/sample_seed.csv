@@ -1,0 +1,14 @@
+
+    
+    
+    
+    create table "airflow"."dbt_demo"."sample_seed" ("id" integer,"name" text,"amount" integer)
+  ;
+    -- dbt seed --
+    
+          insert into "airflow"."dbt_demo"."sample_seed" ("id", "name", "amount") values
+          (%s,%s,%s),(%s,%s,%s),(%s,%s,%s)
+      
+
+;
+  

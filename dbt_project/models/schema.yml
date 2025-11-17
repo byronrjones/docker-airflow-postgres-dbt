@@ -1,0 +1,17 @@
+version: 2
+
+seeds:
+  - name: sample_seed
+    description: "A small seed file used for demo"
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+
+models:
+  - name: my_first_model
+    description: "Simple model selecting from the seed"

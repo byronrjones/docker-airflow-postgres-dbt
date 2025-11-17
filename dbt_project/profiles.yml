@@ -1,0 +1,13 @@
+dbt_demo:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      threads: 1
+      host: postgres
+      port: 5432
+      user: airflow
+      password: airflow
+      dbname: airflow
+      schema: dbt_demo
+      keepalives_idle: 0
